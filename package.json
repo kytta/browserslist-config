@@ -2,5 +2,9 @@
   "name": "@kytta/browserslist-config",
   "version": "1.0.0",
   "author": "Nikita Karamov <me@kytta.dev>",
-  "license": "ISC"
+  "license": "ISC",
+  "main": "index.cjs",
+  "peerDependencies": {
+    "browserslist": ">=3"
+  }
 }
